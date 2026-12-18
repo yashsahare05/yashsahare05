@@ -112,33 +112,6 @@ What I reach for, and what I'm still getting comfortable with.
 </tr>
 </table>
 
-<br>
-
-### <samp>03 &nbsp; / &nbsp; CODE IN PUBLIC</samp>
-
-Reading code, tracing bugs, and sending small pull requests. Learning what it takes to get from a local fix to a change a maintainer actually wants to merge.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<sub>CODEBASE</sub>
-<h4>Supabase</h4>
-<a href="https://github.com/search?q=org%3Asupabase+author%3Ayashsahare05+is%3Apr&amp;type=pullrequests"><strong>My pull requests ↗</strong></a>
-</td>
-<td width="50%" valign="top">
-<sub>CODEBASE</sub>
-<h4>TensorFlow</h4>
-<a href="https://github.com/search?q=org%3Atensorflow+author%3Ayashsahare05+is%3Apr&amp;type=pullrequests"><strong>My pull requests ↗</strong></a>
-</td>
-</tr>
-</table>
-
-<p>
-<a href="https://github.com/pulls?q=is%3Apr+author%3Ayashsahare05"><strong>All pull requests ↗</strong></a>
-&nbsp;&nbsp; / &nbsp;&nbsp;
-<a href="https://github.com/yashsahare05?tab=repositories">Repositories ↗</a>
-</p>
-
 <br><br>
 
 ---
