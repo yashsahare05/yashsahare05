@@ -20,15 +20,23 @@
 
 I'm interested in how models learn, how software holds together, and where both break. Right now that means learning the fundamentals properly and getting comfortable in codebases I didn't write.
 
-```yaml
-whoami:
-  name:        Yash Sahare
-  based_in:    Pune, India
-  studying:    Electronics & Communication Engineering
-  founder_of:  Quazor Labs        # software studio, client projects
-  learning:    [ML fundamentals, computer vision, backend systems]
-  reading:     other people's code
-```
+<table>
+<tr>
+<td width="25%" valign="top">
+<sub>BASED IN</sub><br>
+<strong>Pune, India</strong>
+</td>
+<td width="30%" valign="top">
+<sub>FOUNDER OF</sub><br>
+<strong>Quazor Labs</strong><br>
+<sub>Software studio, client projects</sub>
+</td>
+<td width="45%" valign="top">
+<sub>FOCUS</sub><br>
+<strong>Machine learning · Computer vision · Backend systems</strong>
+</td>
+</tr>
+</table>
 
 <br>
 
